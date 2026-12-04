@@ -110,7 +110,7 @@ export const MANUAL_MINUTES_PER_PAGE = 3 // time a person spends reading, decidi
 export const aiTiers = [
   {
     name: 'Starter',
-    price: 'R1300 – R20000',
+    price: 'R1500 ',
     per: '/month',
     executions: 10000,
     pages: 20000,
@@ -120,7 +120,7 @@ export const aiTiers = [
   },
   {
     name: 'Pro',
-    price: 'R25000 – R45000',
+    price: 'R35000',
     per: '/month',
     executions: 50000,
     pages: 100000,
@@ -131,7 +131,7 @@ export const aiTiers = [
   },
   {
     name: 'Enterprise',
-    price: 'From R50,000',
+    price: 'From R50000',
     per: '/month',
     executions: null,
     pages: 700000,
