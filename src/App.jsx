@@ -1,4 +1,5 @@
-import { Route, Routes } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Route, Routes, useLocation } from 'react-router-dom'
 import { Footer, Nav, ScrollToTop } from './components/Chrome.jsx'
 import Home from './pages/Home.jsx'
 import { Product, ProductsIndex } from './pages/Products.jsx'
@@ -14,9 +15,28 @@ import Mining from './pages/Mining.jsx'
 import { Announcement, RevealOnScroll } from './components/Motion.jsx'
 import { SupportWidget } from './components/Support.jsx'
 
+const SITE_URL = 'https://acesoftwares.tech'
+
+// Every route is served from the same index.html, so the canonical URL is set here per page.
+// A fixed canonical in index.html would tell search engines every page is a copy of the home page.
+function CanonicalUrl() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    let link = document.head.querySelector('link[rel="canonical"]')
+    if (!link) {
+      link = document.createElement('link')
+      link.rel = 'canonical'
+      document.head.appendChild(link)
+    }
+    link.href = SITE_URL + (pathname === '/' ? '/' : pathname.replace(/\/+$/, ''))
+  }, [pathname])
+  return null
+}
+
 export default function App() {
   return (
     <>
+      <CanonicalUrl />
       <ScrollToTop />
       <RevealOnScroll />
       <Announcement />

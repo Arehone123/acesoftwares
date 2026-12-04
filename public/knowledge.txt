@@ -3,19 +3,19 @@ AceSoftwares is an automation agency that builds business operating systems, n8n
 Support: 24/7 for every client. Email: info@acetheacademia.com or n8ncapetown@gmail.com. Website: https://acesoftwares.tech
 
 ## Pricing
-- Products (Ace OS apps): monthly retainer billed at R450 per hour. Unused hours roll over for one month.
-  - Starter: R4,500/month (10 hours). One product, kept healthy and improving. Includes: 1 Ace OS product, hosted & maintained; Bug fixes & minor tweaks; 24/7 support line & monitoring; Fixes next business day; Monthly usage report.
-  - Growth: R11,250/month (25 hours). Several products, customised to how you work. Includes: Up to 3 Ace OS products; Custom fields, reports & dashboards; New mini-workflows each month; 24/7 support, fixes within 12 hours; Monthly strategy call.
-  - Scale: R22,500/month (50 hours). A full digital back office for your business. Includes: All Ace OS products available; Dedicated automation engineer; 24/7 priority support, fixes within 4 hours; Custom integrations & AI agents; Quarterly ROI review.
+- Products (Ace OS apps): monthly retainer billed at R1,350 per hour. Unused hours roll over for one month.
+  - Starter: R13,500/month (10 hours). One product, kept healthy and improving. Includes: 1 Ace OS product, hosted & maintained; Bug fixes & minor tweaks; 24/7 support line & monitoring; Fixes next business day; Monthly usage report.
+  - Growth: R33,750/month (25 hours). Several products, customised to how you work. Includes: Up to 3 Ace OS products; Custom fields, reports & dashboards; New mini-workflows each month; 24/7 support, fixes within 12 hours; Monthly strategy call.
+  - Scale: R67,500/month (50 hours). A full digital back office for your business. Includes: All Ace OS products available; Dedicated automation engineer; 24/7 priority support, fixes within 4 hours; Custom integrations & AI agents; Quarterly ROI review.
 - Workflows: priced on hours saved. We charge 30% of the value of the hours a workflow saves; the client keeps 70%. If it saves nothing, the client pays nothing.
 - Free discovery audit for every new client. 30 days of fixes included after launch.
 - Software and AI accounts: clients can use their own accounts and pay providers at cost, or choose a managed AI plan.
 
 ## AI agents (managed AI plans)
 We build AI agents on n8n. Clients can power them with their own AI keys (at cost) or our managed AI models on a fixed monthly plan.
-- Starter: R500 – R1,000/month. 10,000 lightweight / standard executions. About 20,000 pages (~10 million words) a month. Good for: Email & WhatsApp triage, FAQ / support answers, Short summaries & replies, Data extraction from forms.
-- Pro: R2,500 – R5,000/month. 50,000 multi-step LLM executions + document parsing. About 100,000 pages (~50 million words) a month. Good for: Invoice & contract parsing, CV screening & ranking, Multi-step research agents, Tender document summaries.
-- Enterprise: From R10,000/month. Custom: heavy document processing & multi-agent systems. About 700,000 pages (~350 million words) a month. Good for: Bulk unstructured extraction, Multi-agent orchestration, Large knowledge bases (RAG), Premium reasoning models.
+- Starter: R1500 /month. 10,000 lightweight / standard executions. About 20,000 pages (~10 million words) a month. Good for: Email & WhatsApp triage, FAQ / support answers, Short summaries & replies, Data extraction from forms.
+- Pro: R35000/month. 50,000 multi-step LLM executions + document parsing. About 100,000 pages (~50 million words) a month. Good for: Invoice & contract parsing, CV screening & ranking, Multi-step research agents, Tender document summaries.
+- Enterprise: From R50000/month. Custom: heavy document processing & multi-agent systems. About 700,000 pages (~350 million words) a month. Good for: Bulk unstructured extraction, Multi-agent orchestration, Large knowledge bases (RAG), Premium reasoning models.
 - 1 page is assumed to be about 500 words.
 
 ## Training, workshops and pilots

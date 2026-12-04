@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "knowledge": "node scripts/build-knowledge.mjs",
-    "predev": "node scripts/build-knowledge.mjs",
+    "sitemap": "node scripts/build-sitemap.mjs",
+    "predev": "node scripts/build-knowledge.mjs && node scripts/build-sitemap.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-knowledge.mjs",
+    "prebuild": "node scripts/build-knowledge.mjs && node scripts/build-sitemap.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
