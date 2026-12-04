@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------
 // Business settings — change these and the whole site updates.
 // ---------------------------------------------------------------
-export const RETAINER_RATE = 450 // Rands per retainer hour (apps)
+export const RETAINER_RATE = 1350 // Rands per retainer hour (apps)
 export const FEE_SHARE = 0.3 // Share of saved-hour value we charge on workflows
 export const CONTACT_EMAILS = ['info@acetheacademia.com', 'n8ncapetown@gmail.com']
 export const CONTACT_EMAIL = CONTACT_EMAILS[0]
@@ -110,7 +110,7 @@ export const MANUAL_MINUTES_PER_PAGE = 3 // time a person spends reading, decidi
 export const aiTiers = [
   {
     name: 'Starter',
-    price: 'R500 – R1,000',
+    price: 'R1300 – R20000',
     per: '/month',
     executions: 10000,
     pages: 20000,
@@ -120,7 +120,7 @@ export const aiTiers = [
   },
   {
     name: 'Pro',
-    price: 'R2,500 – R5,000',
+    price: 'R25000 – R45000',
     per: '/month',
     executions: 50000,
     pages: 100000,
@@ -131,7 +131,7 @@ export const aiTiers = [
   },
   {
     name: 'Enterprise',
-    price: 'From R10,000',
+    price: 'From R50,000',
     per: '/month',
     executions: null,
     pages: 700000,
